@@ -22,7 +22,7 @@ jobs:
       - name: Prepare site
         run: |
           mkdir site
-          cp one-more-game.html site/index.html
+          cp index.html site/index.html
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
